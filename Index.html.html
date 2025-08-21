@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-book Gestão de Oficinas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-red-900 text-white font-sans">
+
+  <!-- Página Principal -->
+  <div id="pagina-principal">
+
+    <!-- Header -->
+    <header class="flex justify-between items-center px-6 py-4 bg-red-800 shadow-md relative">
+      <h1 class="text-2xl font-bold text-yellow-300">OFICINA TREINAMENTO</h1>
+
+      <!-- Menu desktop -->
+      <nav class="hidden md:flex space-x-6">
+        <a href="#beneficios" class="hover:text-yellow-300">Benefícios</a>
+        <a href="#depoimentos" class="hover:text-yellow-300">Depoimentos</a>
+        <a href="#produto" class="hover:text-yellow-300">Oferta</a>
+        <a href="#noticias" class="hover:text-yellow-300">Notícias</a>
+      </nav>
+
+      <!-- Botão CTA desktop -->
+      <a href="https://pay.cakto.com.br/32cp9cj_530758" 
+         class="hidden md:inline bg-yellow-500 text-white px-4 py-2 rounded-lg shadow hover:bg-yellow-600">
+        Compre Agora!
+      </a>
+
+      <!-- Botão menu mobile -->
+      <button id="menu-btn" class="md:hidden text-white focus:outline-none">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+
+      <!-- Menu mobile -->
+      <div id="menu-mobile" class="absolute top-full left-0 w-full bg-red-800 shadow-md flex flex-col items-center py-4 space-y-4 hidden">
+        <a href="#beneficios" class="hover:text-yellow-300">Benefícios</a>
+        <a href="#depoimentos" class="hover:text-yellow-300">Depoimentos</a>
+        <a href="#produto" class="hover:text-yellow-300">Oferta</a>
+        <a href="#noticias" class="hover:text-yellow-300">Notícias</a>
+        <a href="https://pay.cakto.com.br/32cp9cj_530758" class="bg-yellow-500 text-white px-4 py-2 rounded-lg shadow hover:bg-yellow-600">Compre Agora!</a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="text-center py-16 bg-red-700 text-white">
+
+      <!-- CRONÔMETRO no topo -->
+      <div class="mb-8">
+        <p class="text-3xl font-bold text-yellow-300">🔥 Promoção Limitada</p>
+        <p class="text-lg font-semibold mb-2">Vai perder mesmo?</p>
+        <div id="timer" class="bg-black text-red-500 px-8 py-4 rounded-2xl text-6xl font-extrabold shadow-lg inline-block"></div>
+      </div>
+
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Não perca mais dinheiro agora!</h1>
+      <p class="text-lg md:text-xl mb-6">Não deixe o caos reinar em sua oficina.</p>
+
+      <img src="imagens/produto1.png" alt="Produto" class="mx-auto max-w-xs md:max-w-md mb-6 rounded-xl shadow-lg">
+
+      <a href="https://pay.cakto.com.br/32cp9cj_530758" class="bg-yellow-500 text-white px-6 py-3 rounded-lg font-bold shadow hover:bg-yellow-600">Comprar Agora</a>
+    </section>
+
+    <!-- Oferta -->
+    <section id="produto" class="py-20 px-6 text-center bg-red-800">
+      <h2 class="text-3xl font-bold mb-6 text-yellow-300">Oferta Especial</h2>
+      <p class="text-lg mb-6">Nosso e-book custa <span class="line-through">R$ 29,90</span>, mas HOJE você leva por apenas:</p>
+
+      <!-- PREÇO EM DESTAQUE -->
+      <div class="inline-block bg-yellow-500 text-white px-10 py-6 rounded-2xl shadow-2xl mb-8">
+        <p class="text-6xl font-extrabold drop-shadow-lg">R$ 14,90</p>
+      </div>
+
+      <br>
+
+      <a href="https://pay.cakto.com.br/32cp9cj_530758" class="bg-yellow-600 text-white px-10 py-5 rounded-xl shadow-lg hover:bg-yellow-700 font-bold text-xl transition">Quero o meu agora!</a>
+    </section>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="py-16 px-6 bg-red-700 text-white">
+      <h2 class="text-3xl font-bold text-center mb-10 text-yellow-300">✅ Benefícios do E-book</h2>
+      <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        <div class="bg-red-800 p-6 rounded-xl shadow">
+          <p class="text-lg">📈 Aumente seus lucros com gestão eficiente.</p>
+        </div>
+        <div class="bg-red-800 p-6 rounded-xl shadow">
+          <p class="text-lg">💰 Controle financeiro simples e prático.</p>
+        </div>
+        <div class="bg-red-800 p-6 rounded-xl shadow">
+          <p class="text-lg">⚡ Dicas rápidas que você aplica no mesmo dia.</p>
+        </div>
+        <div class="bg-red-800 p-6 rounded-xl shadow">
+          <p class="text-lg">📊 Planejamento para crescimento sustentável.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Malefícios -->
+    <section id="maleficios" class="py-16 px-6 bg-red-800 text-white">
+      <h2 class="text-3xl font-bold text-center mb-10 text-yellow-300">❌ Malefícios de Não Usar o E-book</h2>
+      <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        <div class="bg-red-700 p-6 rounded-xl shadow">
+          <p class="text-lg">📉 Perda de clientes por falta de organização.</p>
+        </div>
+        <div class="bg-red-700 p-6 rounded-xl shadow">
+          <p class="text-lg">💸 Prejuízos por não ter controle financeiro.</p>
+        </div>
+        <div class="bg-red-700 p-6 rounded-xl shadow">
+          <p class="text-lg">⏳ Tempo perdido em processos confusos.</p>
+        </div>
+        <div class="bg-red-700 p-6 rounded-xl shadow">
+          <p class="text-lg">🚫 Risco de fechar as portas em poucos anos.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comentários -->
+    <section id="depoimentos" class="py-16 px-6 bg-red-700 text-white">
+      <h2 class="text-3xl font-bold text-center mb-10 text-yellow-300">⭐ Mais de 1.000 Downloads!</h2>
+      <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
+        <div class="bg-red-800 p-6 rounded-xl shadow">
+          <p class="italic">"Esse e-book mudou totalmente a forma como administro minha oficina. Lucro mais e gasto menos!"</p>
+          <p class="mt-2 font-bold text-yellow-300">– Carlos M.</p>
+        </div>
+        <div class="bg-red-800 p-6 rounded-xl shadow">
+          <p class="italic">"Fácil de entender, direto ao ponto. Recomendo para qualquer dono de oficina."</p>
+          <p class="mt-2 font-bold text-yellow-300">– Ana P.</p>
+        </div>
+        <div class="bg-red-800 p-6 rounded-xl shadow">
+          <p class="italic">"Já testei várias soluções, mas nada prático como esse material. Ótimo custo-benefício!"</p>
+          <p class="mt-2 font-bold text-yellow-300">– João S.</p>
+        </div>
+        <div class="bg-red-800 p-6 rounded-xl shadow">
+          <p class="italic">"Em pouco tempo, consegui organizar tudo e parar de perder dinheiro."</p>
+          <p class="mt-2 font-bold text-yellow-300">– Fernando R.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Notícias -->
+    <section id="noticias" class="py-16 px-6 bg-red-700">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold mb-8 text-center text-yellow-300">📰 Notícias Recentes</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+
+          <div class="bg-red-800 p-6 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-2">60% das empresas fecham em até 5 anos</h3>
+            <p class="text-sm text-gray-200">
+              Dados do IBGE indicam que cerca de seis em cada dez empresas nascidas em 2012 encerraram suas atividades em um período de cinco anos.
+            </p>
+            <a href="https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/25751-six-out-of-every-ten-enterprises-born-in-2012-closed-their-doors-in-five-year-time" target="_blank" class="text-yellow-300 underline">Leia mais</a>
+          </div>
+
+          <div class="bg-red-800 p-6 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-2">20% não sobrevivem ao primeiro ano</h3>
+            <p class="text-sm text-gray-200">
+              Estudo do IBGE mostra que cerca de 20% das empresas não conseguem ultrapassar o primeiro ano de atividade.
+            </p>
+            <a href="https://agenciadenoticias.ibge.gov.br/en/agencia-press-room/2185-news-agency/releases-en/11456-asi-almost-half-of-the-companies-created-in-1997-had-been-closed-by-2005" target="_blank" class="text-yellow-300 underline">Leia mais</a>
+          </div>
+
+          <div class="bg-red-800 p-6 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-2">Positivo: saldo de empresas em 2020 foi de +192 mil</h3>
+            <p class="text-sm text-gray-200">
+              Em 2020, o saldo entre empresas que entraram e saíram do mercado foi positivo: 826,4 mil entraram e 634,4 mil saíram — totalizando mais 192 mil.
+            </p>
+            <a href="https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/35292-despite-the-pandemic-number-of-companies-in-the-market-remains-positive-in-2020" target="_blank" class="text-yellow-300 underline">Leia mais</a>
+          </div>
+
+          <div class="bg-red-800 p-6 rounded-xl shadow">
+            <h3 class="text-xl font-bold mb-2">Equilíbrio em 2019: +290,9 mil empresas</h3>
+            <p class="text-sm text-gray-200">
+              Em 2019, após anos de saldo negativo, o número de empresas abertas superou o de fechadas em 290,9 mil.
+            </p>
+            <a href="https://agenciadenoticias.ibge.gov.br/en/agencia-news/2184-news-agency/news/31972-balance-between-open-and-closed-enterprises-returns-to-positive-in-2019" target="_blank" class="text-yellow-300 underline">Leia mais</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    // Lógica para o menu mobile
+    const menuBtn = document.getElementById('menu-btn');
+    const menuMobile = document.getElementById('menu-mobile');
+    let isMenuOpen = false;
+
+    menuBtn.addEventListener('click', () => {
+      isMenuOpen = !isMenuOpen;
+      menuMobile.classList.toggle('hidden', !isMenuOpen);
+    });
+
+    // Cronômetro 5 minutos
+    function startTimer(duration, display) {
+      let timer = duration, minutes, seconds;
+      const countdown = setInterval(() => {
+        minutes = parseInt(timer / 60, 10);
+        seconds = parseInt(timer % 60, 10);
+
+        minutes = minutes < 10 ? "0" + minutes : minutes;
+        seconds = seconds < 10 ? "0" + seconds : seconds;
+
+        display.textContent = minutes + ":" + seconds;
+
+        if (--timer < 0) {
+          clearInterval(countdown);
+          display.textContent = "Promoção Encerrada";
+        }
+      }, 1000);
+    }
+
+    window.onload = function () {
+      const fiveMinutes = 60 * 5,
+            display = document.querySelector('#timer');
+      startTimer(fiveMinutes, display);
+    };
+  </script>
+  <!-- Footer -->
+<footer class="bg-red-800 text-gray-200 py-8 px-6 text-center">
+  <div class="max-w-6xl mx-auto space-y-4">
+    <p class="text-lg font-semibold">Oficina Treinamento</p>
+    <p>Rua Sol Ponte, 256 - Parauapebas, PA</p>
+    <p>E-mail: <a href="mailto:contato@treinamentoOT.com" class="underline text-yellow-300">contato@treinamentoOT.com</a> | Telefone: <a href="tel:+5594981349943" class="underline text-yellow-300">(94) 98134-9943</a></p>
+    <div class="flex justify-center space-x-6 mt-4">
+      <a href="#" class="hover:text-yellow-300">Política de Privacidade</a>
+      <a href="#" class="hover:text-yellow-300">Termos de Uso</a>
+      <a href="#" class="hover:text-yellow-300">Suporte</a>
+    </div>
+    <p class="mt-6 text-sm text-gray-300">© 2025 - Todos os direitos reservados.</p>
+  </div>
+</footer>
+<!-- Botão WhatsApp -->
+<a href="https://wa.me/5594981349943" target="_blank" 
+   class="fixed bottom-6 right-6 bg-green-500 hover:bg-green-600 text-white rounded-full p-4 shadow-lg flex items-center justify-center z-50">
+  <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M20.52 3.48A11.72 11.72 0 0012 0C5.373 0 0 5.373 0 12c0 2.107.547 4.08 1.5 5.81L0 24l6.36-1.62A11.962 11.962 0 0012 24c6.627 0 12-5.373 12-12 0-3.207-1.252-6.195-3.48-8.52zM12 22.25a10.2 10.2 0 01-5.34-1.53l-.38-.23-3.77.96.99-3.68-.24-.38A10.2 10.2 0 011.75 12 10.25 10.25 0 1112 22.25zm5.35-7.74c-.29-.15-1.72-.85-1.99-.95-.27-.1-.47-.15-.67.15s-.77.95-.94 1.15c-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.76-1.44-1.7-1.61-1.99-.17-.29-.02-.45.13-.6.13-.13.29-.34.43-.51.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.51-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51-.17-.01-.36-.01-.55-.01s-.51.07-.78.36c-.27.29-1.04 1.01-1.04 2.46 0 1.45 1.07 2.86 1.22 3.06.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.1 1.72-.7 1.96-1.37.24-.66.24-1.22.17-1.37-.07-.15-.26-.23-.55-.37z"/>
+  </svg>
+</a>
+</body>
+</html>
